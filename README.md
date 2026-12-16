@@ -193,6 +193,7 @@ most of these are mitigations, not fixes.
 - [b70-setup](https://github.com/jeffgrover/b70-setup): B70 as a USB4 eGPU, llama.cpp SYCL + llama-swap.
 - [gemma4-intelb70-archsetup](https://github.com/ChrisTitusTech/gemma4-intelb70-archsetup): Arch Linux + Ollama build.
 - [qwen38-flash-next-b70-offload](https://github.com/sybil-solutions/qwen38-flash-next-b70-offload) (archived): a 180B MoE on one B70 with experts on NVMe.
+- [arc-b70-qwen-recipe](https://github.com/mike1sa/arc-b70-qwen-recipe) (mike1sa): measured xe-serve tuning recipe for Qwen4-35B-A3B at 262K on one B70 — engine flags, benchmark variants, and reproducible reports (+20% single-stream, +39% multi-stream decode).
 
 ## Models tested on a B70
 
